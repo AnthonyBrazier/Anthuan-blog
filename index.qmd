@@ -1,0 +1,49 @@
+---
+title: "Bem-vindo ao meu Blog de Python"
+format: html
+---
+
+# 🐍 Bem-vindo ao meu Blog de Python!
+
+Olá! 👋  
+Este é o meu espaço pessoal para compartilhar **projetos, estudos e atividades** desenvolvidas durante meu aprendizado em Python.
+
+Aqui você vai encontrar:
+
+✅ **Atividades práticas**  
+✅ **Visualizações interativas**  
+✅ **Códigos comentados e explicados**  
+✅ **Projetos reais que estou desenvolvendo**  
+<br>
+
+---
+
+## 🚀 Sobre este blog
+
+Criei este blog utilizando o **Quarto**, uma ferramenta poderosa para criar documentos, sites e dashboards com suporte total a Python.
+
+O objetivo deste espaço é **registrar minha evolução**, ajudar outros estudantes e montar um portfólio sólido para minha carreira em tecnologia.
+
+---
+
+## 📂 Acesse as atividades pelo menu acima
+
+No topo da página você encontrará o menu com cada atividade organizada como:
+
+📌 *Atividade 1 – Cotação do Dólar*  
+📌 *Atividade 2 – Monitoramento de Frota (SPTrans)*  
+📌 *Atividade 3 – Regressão Linear*  
+
+Cada página contém:
+
+- Explicação
+- Código utilizado
+- Resultado
+- Gráficos gerados automaticamente
+
+---
+
+## ✨ Obrigado por visitar!
+
+Fique à vontade para explorar, aprender e acompanhar minha jornada na programação!
+

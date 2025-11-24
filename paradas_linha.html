@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ff2e0e3ab556676226a218b8383f291b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ff2e0e3ab556676226a218b8383f291b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ff2e0e3ab556676226a218b8383f291b = L.map(
+                "map_ff2e0e3ab556676226a218b8383f291b",
+                {
+                    center: [-23.5299502, -46.6715388],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ea16344f90fe9993ad3f47083aa0323a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ea16344f90fe9993ad3f47083aa0323a.addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+            var marker_f6b66f8b05d0bf12bf7be7f1f99771d5 = L.marker(
+                [-23.534564, -46.654302],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_9d43646471d7d1fcbbad6c2733ab70aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_563bc6a93019eee5c6a7da3a94e160fd = $(`<div id="html_563bc6a93019eee5c6a7da3a94e160fd" style="width: 100.0%; height: 100.0%;">ANGELICA B/C AV   ANGELICA</div>`)[0];
+                popup_9d43646471d7d1fcbbad6c2733ab70aa.setContent(html_563bc6a93019eee5c6a7da3a94e160fd);
+            
+        
+
+        marker_f6b66f8b05d0bf12bf7be7f1f99771d5.bindPopup(popup_9d43646471d7d1fcbbad6c2733ab70aa)
+        ;
+
+        
+    
+    
+            var marker_6c29d0410e4cef073b8ed94c2f5f8c72 = L.marker(
+                [-23.525799, -46.679251],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_b0a7b54252d913586f6d4a4d4b38dc60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2904fd51c8d5ab56b9b97cd28476ad6 = $(`<div id="html_f2904fd51c8d5ab56b9b97cd28476ad6" style="width: 100.0%; height: 100.0%;">PARADA PALMEIRAS B/C R PADRE ANTONIO TOMAS/ AV POMPEIA</div>`)[0];
+                popup_b0a7b54252d913586f6d4a4d4b38dc60.setContent(html_f2904fd51c8d5ab56b9b97cd28476ad6);
+            
+        
+
+        marker_6c29d0410e4cef073b8ed94c2f5f8c72.bindPopup(popup_b0a7b54252d913586f6d4a4d4b38dc60)
+        ;
+
+        
+    
+    
+            var marker_ddbf835e368f1799f18cfec715804ba4 = L.marker(
+                [-23.526523, -46.673588],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_51c7edb8cced5dc8bfd0c0d2ac70ae91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1f4e0d129dcf0817f107a8ab9a1f6cf = $(`<div id="html_e1f4e0d129dcf0817f107a8ab9a1f6cf" style="width: 100.0%; height: 100.0%;">ANTARTICA B/C PC SOUSA ARANHA/ VDTO ANTARTICA</div>`)[0];
+                popup_51c7edb8cced5dc8bfd0c0d2ac70ae91.setContent(html_e1f4e0d129dcf0817f107a8ab9a1f6cf);
+            
+        
+
+        marker_ddbf835e368f1799f18cfec715804ba4.bindPopup(popup_51c7edb8cced5dc8bfd0c0d2ac70ae91)
+        ;
+
+        
+    
+    
+            var marker_ffe95fea322e6f53d9f9ce6a9a8d1066 = L.marker(
+                [-23.528131, -46.670652],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_4bed9c404865261e62e75abed63e7c3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09cd8ed9711ae8f95fe589dc28642357 = $(`<div id="html_09cd8ed9711ae8f95fe589dc28642357" style="width: 100.0%; height: 100.0%;">BABY BARIONY B/C R DONA GERMAINE BUCHARD/ R MINISTRO GODOI</div>`)[0];
+                popup_4bed9c404865261e62e75abed63e7c3b.setContent(html_09cd8ed9711ae8f95fe589dc28642357);
+            
+        
+
+        marker_ffe95fea322e6f53d9f9ce6a9a8d1066.bindPopup(popup_4bed9c404865261e62e75abed63e7c3b)
+        ;
+
+        
+    
+    
+            var marker_da5612a4417f0e1339e3f2cf1e9f8d9f = L.marker(
+                [-23.53021, -46.6669],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_bdda34a6e22c2270abde3566e56576d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d79c479b17b0e37761f7306d30e2ff2a = $(`<div id="html_d79c479b17b0e37761f7306d30e2ff2a" style="width: 100.0%; height: 100.0%;">PQ. DA ÁGUA BRANCA B/C R MINISTRO GODOI/ R LINCOLN ALBUQUERQUE</div>`)[0];
+                popup_bdda34a6e22c2270abde3566e56576d8.setContent(html_d79c479b17b0e37761f7306d30e2ff2a);
+            
+        
+
+        marker_da5612a4417f0e1339e3f2cf1e9f8d9f.bindPopup(popup_bdda34a6e22c2270abde3566e56576d8)
+        ;
+
+        
+    
+    
+            var marker_55b953f0bab03be77d30eed8ebc1e08f = L.marker(
+                [-23.52494, -46.698995],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_4ef23560aa9915937f665708863dd5bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebf20f35e1fe632cb56299f9241bac21 = $(`<div id="html_ebf20f35e1fe632cb56299f9241bac21" style="width: 100.0%; height: 100.0%;">SCIPIAO B/C R SCIPIAO/ R AURELIA</div>`)[0];
+                popup_4ef23560aa9915937f665708863dd5bf.setContent(html_ebf20f35e1fe632cb56299f9241bac21);
+            
+        
+
+        marker_55b953f0bab03be77d30eed8ebc1e08f.bindPopup(popup_4ef23560aa9915937f665708863dd5bf)
+        ;
+
+        
+    
+    
+            var marker_8404e11385de56f09c54f88c22215afb = L.marker(
+                [-23.524994, -46.695297],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_9717f0b1c64df48fe084acd8e3a6cd71 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e13f6dcfa561ca243d87e1d83d264f9 = $(`<div id="html_5e13f6dcfa561ca243d87e1d83d264f9" style="width: 100.0%; height: 100.0%;">VESPASIANO B/C R VESPASIANO/ R CAIO GRACO</div>`)[0];
+                popup_9717f0b1c64df48fe084acd8e3a6cd71.setContent(html_5e13f6dcfa561ca243d87e1d83d264f9);
+            
+        
+
+        marker_8404e11385de56f09c54f88c22215afb.bindPopup(popup_9717f0b1c64df48fe084acd8e3a6cd71)
+        ;
+
+        
+    
+    
+            var marker_d82d340aaf48d821dbb495040e1c5b12 = L.marker(
+                [-23.525029, -46.690074],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_f3bb6d619c77aa953d6349ec9f796ae6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_702258a62575446454dd54dadb0db5e5 = $(`<div id="html_702258a62575446454dd54dadb0db5e5" style="width: 100.0%; height: 100.0%;">CORNELIA R CLAUDIO/ R CRASSO</div>`)[0];
+                popup_f3bb6d619c77aa953d6349ec9f796ae6.setContent(html_702258a62575446454dd54dadb0db5e5);
+            
+        
+
+        marker_d82d340aaf48d821dbb495040e1c5b12.bindPopup(popup_f3bb6d619c77aa953d6349ec9f796ae6)
+        ;
+
+        
+    
+    
+            var marker_0abbc1ccf399bce6ddb52b75070eeacb = L.marker(
+                [-23.523407, -46.700541],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_c4f9c45c4d0366bdf95c68ba31a8b9a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b9eae1271d5740596dd2d24696f3980 = $(`<div id="html_4b9eae1271d5740596dd2d24696f3980" style="width: 100.0%; height: 100.0%;">CATAO B/C R FAUSTOLO/ R ROMA</div>`)[0];
+                popup_c4f9c45c4d0366bdf95c68ba31a8b9a4.setContent(html_4b9eae1271d5740596dd2d24696f3980);
+            
+        
+
+        marker_0abbc1ccf399bce6ddb52b75070eeacb.bindPopup(popup_c4f9c45c4d0366bdf95c68ba31a8b9a4)
+        ;
+
+        
+    
+    
+            var marker_0b64a0b96179e2a946b0ab9eca1f3979 = L.marker(
+                [-23.52517, -46.683408],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_6e389872747d96e2aed32fea733c4831 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba61a4612329e2bf6948d67d771a7853 = $(`<div id="html_ba61a4612329e2bf6948d67d771a7853" style="width: 100.0%; height: 100.0%;">SESC POMPEIA B/C R TURIASSU/ R BARAO DO BANANAL</div>`)[0];
+                popup_6e389872747d96e2aed32fea733c4831.setContent(html_ba61a4612329e2bf6948d67d771a7853);
+            
+        
+
+        marker_0b64a0b96179e2a946b0ab9eca1f3979.bindPopup(popup_6e389872747d96e2aed32fea733c4831)
+        ;
+
+        
+    
+    
+            var marker_1150e605b72abdcc73a66ebfe1830d78 = L.marker(
+                [-23.540545, -46.643624],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_06217396fcbc773a2aa8c161ba86bad6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82de13007b32855c424f0d668ccf92aa = $(`<div id="html_82de13007b32855c424f0d668ccf92aa" style="width: 100.0%; height: 100.0%;">VITORIA B/C R VITORIA/ AL BARAO DE CAMPINAS</div>`)[0];
+                popup_06217396fcbc773a2aa8c161ba86bad6.setContent(html_82de13007b32855c424f0d668ccf92aa);
+            
+        
+
+        marker_1150e605b72abdcc73a66ebfe1830d78.bindPopup(popup_06217396fcbc773a2aa8c161ba86bad6)
+        ;
+
+        
+    
+    
+            var marker_f4c9175c34446545aa718984e0a60800 = L.marker(
+                [-23.532847, -46.657404],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_5e9ebb246455b01681b4bef214468d39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a2a49fe8857046c456afb337fa7dd59 = $(`<div id="html_3a2a49fe8857046c456afb337fa7dd59" style="width: 100.0%; height: 100.0%;">ROSA E SILVA C/B R OLIMPIA DE ALMEIDA PRADO/ R LOPES DE OLIVEIRA</div>`)[0];
+                popup_5e9ebb246455b01681b4bef214468d39.setContent(html_3a2a49fe8857046c456afb337fa7dd59);
+            
+        
+
+        marker_f4c9175c34446545aa718984e0a60800.bindPopup(popup_5e9ebb246455b01681b4bef214468d39)
+        ;
+
+        
+    
+    
+            var marker_f2e2bc98d52148924cc947cb18737e09 = L.marker(
+                [-23.538708, -46.646888],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_d98d6684fbb7b0c4ddfca89492149290 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08f8cfb5c76fe650354ba160d21c3639 = $(`<div id="html_08f8cfb5c76fe650354ba160d21c3639" style="width: 100.0%; height: 100.0%;">ANA CINTRA B/C R DOUTOR FREDERICO STEIDEL/ AV DUQUE DE CAXIAS</div>`)[0];
+                popup_d98d6684fbb7b0c4ddfca89492149290.setContent(html_08f8cfb5c76fe650354ba160d21c3639);
+            
+        
+
+        marker_f2e2bc98d52148924cc947cb18737e09.bindPopup(popup_d98d6684fbb7b0c4ddfca89492149290)
+        ;
+
+        
+    
+    
+            var marker_7b63e7c5fcc95517f57883f731f707f4 = L.marker(
+                [-23.532068, -46.660957],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_a2eb14d5db8cff358436dd1488f859ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e148c5a438fb39aff74eeb26df60553 = $(`<div id="html_3e148c5a438fb39aff74eeb26df60553" style="width: 100.0%; height: 100.0%;">PACAEMBU B/C R FRANCISCO ESTACIO FORTES/ AV PACAEMBU</div>`)[0];
+                popup_a2eb14d5db8cff358436dd1488f859ed.setContent(html_3e148c5a438fb39aff74eeb26df60553);
+            
+        
+
+        marker_7b63e7c5fcc95517f57883f731f707f4.bindPopup(popup_a2eb14d5db8cff358436dd1488f859ed)
+        ;
+
+        
+    
+    
+            var marker_3b6deca046b3d96a6f6a79c3ff2998a9 = L.marker(
+                [-23.536318, -46.651201],
+                {
+}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_d482bac3eeb9ab6897d0b022120be512 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5613bc17cd5d66dcd74827c20fd3d28 = $(`<div id="html_a5613bc17cd5d66dcd74827c20fd3d28" style="width: 100.0%; height: 100.0%;">NOTHMANN C/B R GENERAL JULIO MARCONDES SALGADO/ AL NOTHMANN</div>`)[0];
+                popup_d482bac3eeb9ab6897d0b022120be512.setContent(html_a5613bc17cd5d66dcd74827c20fd3d28);
+            
+        
+
+        marker_3b6deca046b3d96a6f6a79c3ff2998a9.bindPopup(popup_d482bac3eeb9ab6897d0b022120be512)
+        ;
+
+        
+    
+    
+            var circle_marker_e7adc9c4e9300479a924f3d6cdda4a1c = L.circleMarker(
+                [-23.5417755, -46.64208975],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_ff2e0e3ab556676226a218b8383f291b);
+        
+    
+        var popup_729155728b312a1ed2c63b5d230567d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b94ab138c59bf4364650a98565ffba6a = $(`<div id="html_b94ab138c59bf4364650a98565ffba6a" style="width: 100.0%; height: 100.0%;">Veículo: 12685 Hora: 2025-11-23T23:58:19Z</div>`)[0];
+                popup_729155728b312a1ed2c63b5d230567d6.setContent(html_b94ab138c59bf4364650a98565ffba6a);
+            
+        
+
+        circle_marker_e7adc9c4e9300479a924f3d6cdda4a1c.bindPopup(popup_729155728b312a1ed2c63b5d230567d6)
+        ;
+
+        
+    
+</script>
+</html>

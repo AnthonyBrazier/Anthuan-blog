@@ -1,0 +1,64 @@
+```{python}
+import os
+import requests
+from dotenv import load_dotenv
+
+load_dotenv()
+token = os.getenv("SPTRANS_TOKEN")
+
+if not token:
+    print("❌ ERRO: Você não definiu SPTRANS_TOKEN no arquivo .env")
+    print("Crie um arquivo .env com: SPTRANS_TOKEN=seu_token_aqui")
+    raise SystemExit()
+
+# Sessão de requisições
+s = requests.Session()
+
+def login():
+    """Autentica na API SPTrans."""
+    url = f"https://api.olhovivo.sptrans.com.br/v2.1/Login/Autenticar?token={token}"
+    r = s.post(url)
+    return r.text == "true"
+
+def buscar_linhas_ativas():
+    """Retorna todas as linhas que possuem veículos ativos no momento."""
+    if not login():
+        print("❌ Não foi possível autenticar na API.")
+        return []
+
+    url = "https://api.olhovivo.sptrans.com.br/v2.1/Posicao"
+    r = s.get(url)
+    data = r.json()
+
+    # Lista de grupos de linhas
+    grupos = data.get("l", [])
+
+    linhas_ativas = []
+
+    for grupo in grupos:
+        # "cl" = código da linha
+        # "lt0" e "lt1" = nome/identificação
+        # "vs" = lista de veículos em movimento
+        if grupo.get("vs"):
+            linhas_ativas.append({
+                "codigo_linha": grupo.get("cl"),
+                "sentido_1": grupo.get("lt0"),
+                "sentido_2": grupo.get("lt1"),
+                "quantidade_veiculos": len(grupo.get("vs"))
+            })
+
+    return linhas_ativas
+
+
+# Executar
+linhas = buscar_linhas_ativas()
+
+if not linhas:
+    print("Nenhuma linha ativa encontrada no momento.")
+else:
+    print(f"🔎 Linhas ativas encontradas: {len(linhas)}\n")
+    for l in linhas[:20]:  # mostra apenas as primeiras 20
+        print(f"🚌 Linha {l['sentido_1']} → {l['sentido_2']}")
+        print(f"   Código: {l['codigo_linha']}")
+        print(f"   Veículos ativos: {l['quantidade_veiculos']}\n")
+``` 
